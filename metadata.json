@@ -1,0 +1,6 @@
+{
+  "name": "LibraSync",
+  "description": "Smart Digital Library Management & Open Library Discovery",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,1176 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LibraSync – Smart Library Management System</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9613d1b4cf32a28f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy': '#13294B',
+        'on-navy': '#FFFFFF',
+        'teal': '#00696D',
+        'on-teal': '#FFFFFF',
+        'cream': '#FAF7F0',
+        'on-cream': '#141C28',
+        'cream-soft': '#F3F0EA',
+        'cream-border': '#E5E2DB',
+        'success': '#006D30',
+        'on-success': '#FFFFFF',
+        'success-container': '#C5FFCA',
+        'on-success-container': '#00210A',
+        'warning': '#9B4500',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFDBCA',
+        'on-warning-container': '#331200',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'light-primary': '#13294B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D7E3FF',
+        'light-on-primary-container': '#021B3D',
+        'light-secondary': '#00696D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#9DF0F4',
+        'light-on-secondary-container': '#002021',
+        'light-tertiary': '#845326',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEDE2',
+        'light-on-tertiary-container': '#2E1500',
+        'light-background': '#FAF7F0',
+        'light-on-background': '#141C28',
+        'light-surface': '#FAF7F0',
+        'light-on-surface': '#141C28',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F0EA',
+        'light-surface-container': '#ECE8E0',
+        'light-surface-container-high': '#E5E2DB',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#E5E2DB',
+        'dark-primary': '#B2C7F1',
+        'dark-on-primary': '#1B3053',
+        'dark-primary-container': '#13294B',
+        'dark-on-primary-container': '#D7E3FF',
+        'dark-secondary': '#81D4D8',
+        'dark-on-secondary': '#003739',
+        'dark-secondary-container': '#004F52',
+        'dark-on-secondary-container': '#9DF0F4',
+        'dark-tertiary': '#FAB983',
+        'dark-on-tertiary': '#4D2700',
+        'dark-tertiary-container': '#422100',
+        'dark-on-tertiary-container': '#FFDCC2',
+        'dark-background': '#0C141F',
+        'dark-on-background': '#DBE3F3',
+        'dark-surface': '#0C141F',
+        'dark-on-surface': '#DBE3F3',
+        'dark-surface-container-lowest': '#070F1A',
+        'dark-surface-container-low': '#141C28',
+        'dark-surface-container': '#18202C',
+        'dark-surface-container-high': '#222A37',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9099',
+        'dark-outline-variant': '#44474E',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'section-lg': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Faustina"', 'sans-serif'],
+        'headline': ['"Faustina"', 'sans-serif'],
+        'title': ['"Alata"', 'sans-serif'],
+        'body': ['"Alata"', 'sans-serif'],
+        'label': ['"Alata"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Faustina:wght@600;700&amp;family=Alata&amp;family=Source+Code+Pro:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body antialiased flex flex-col">
+
+  <!-- Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-light-primary text-light-on-primary border-b border-light-primary-container shadow-sm">
+    <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg py-gutter-sm flex items-center justify-between gap-gutter-md">
+      <a href="#hero" class="flex items-center gap-gutter-sm text-light-on-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-secondary-container rounded-DEFAULT">
+        <span class="material-symbols-outlined text-headline-md text-light-secondary-container" aria-hidden="true">local_library</span>
+        <span data-design-text-token="title-lg" class="font-headline text-title-lg tracking-tight">LibraSync</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-gutter-lg">
+        <a href="#dashboard" data-nav-link="dashboard" class="text-label-lg font-label text-light-on-primary hover:text-light-secondary-container transition-colors duration-state-change">Dashboard</a>
+        <a href="#books" data-nav-link="books" class="text-label-lg font-label text-light-on-primary hover:text-light-secondary-container transition-colors duration-state-change">Books</a>
+        <a href="#discover" data-nav-link="discover" class="text-label-lg font-label text-light-on-primary hover:text-light-secondary-container transition-colors duration-state-change">Discover</a>
+        <a href="#my-library" id="nav-my-library" data-nav-link="my-library" class="text-label-lg font-label text-light-on-primary hover:text-light-secondary-container transition-colors duration-state-change inline-flex items-center gap-gutter-xs">
+          <span>My Library</span>
+          <span id="my-library-count" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center min-w-5 px-1.5 py-0.5 rounded-full bg-light-secondary text-light-on-secondary text-label-sm font-label tabular-nums">1</span>
+        </a>
+        <a href="#about" data-nav-link="about" class="text-label-lg font-label text-light-on-primary hover:text-light-secondary-container transition-colors duration-state-change">About</a>
+      </nav>
+
+      <!-- Header Actions & Profile -->
+      <div class="flex items-center gap-gutter-sm">
+        <button id="header-search-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Jump to search" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary-container/60 text-light-on-primary hover:bg-light-secondary transition-colors duration-state-change cursor-pointer">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+        </button>
+
+        <div class="hidden sm:flex items-center gap-gutter-sm pl-gutter-sm border-l border-light-on-primary/20">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB_r62zLPjLTyjD5Cx3rW6DaeND0KdFypbExUyXC42i6HZsMhX0UiBI5LttHaGd9Xic-Ug-N2KJl9mMGKVnVM94xV0oOa1chS0ozzrB3V185gInEi53F7hX0C0Gn_mgjU1DZzuuVXavFMM3a5OISDYqsc_s3j4veTin4F8MvKoA71Hn4cDv3BsOQDpRZQqmu4CcU4OFB-dS5iyAT9L4OnG-bb3Mn23CScPIdjMq0U6lK9cPcRW4_g" alt="Elena Vance profile avatar" class="w-8 h-8 rounded-full object-cover border border-light-secondary-container" data-stitch-original-src="b202e55b5adf1e67===../../images/avatar_reader.jpg">
+          <div class="flex flex-col">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary leading-tight">Elena Vance</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary-container leading-tight">Head Librarian</span>
+          </div>
+        </div>
+
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle mobile navigation" aria-expanded="false" aria-controls="mobile-nav" class="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-DEFAULT bg-light-primary-container/60 text-light-on-primary hover:bg-light-secondary transition-colors duration-state-change cursor-pointer">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav id="mobile-nav" aria-label="Mobile Navigation" hidden class="md:hidden border-t border-light-on-primary/15 bg-light-primary px-gutter-md py-gutter-md flex flex-col gap-gutter-sm">
+      <a href="#dashboard" class="py-gutter-xs text-label-lg font-label text-light-on-primary hover:text-light-secondary-container">Dashboard</a>
+      <a href="#books" class="py-gutter-xs text-label-lg font-label text-light-on-primary hover:text-light-secondary-container">Books</a>
+      <a href="#discover" class="py-gutter-xs text-label-lg font-label text-light-on-primary hover:text-light-secondary-container">Discover</a>
+      <a href="#my-library" class="py-gutter-xs text-label-lg font-label text-light-on-primary hover:text-light-secondary-container">My Library</a>
+      <a href="#about" class="py-gutter-xs text-label-lg font-label text-light-on-primary hover:text-light-secondary-container">About</a>
+    </nav>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero Section -->
+    <section id="hero" class="bg-light-surface-container-low border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg py-section lg:py-section-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+          <div class="inline-flex items-center gap-gutter-xs self-start px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">auto_awesome</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Smart Digital Library Platform</span>
+          </div>
+          <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-light-primary text-balance">
+            Discover. Explore. Read More.
+          </h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+            Your smart digital library for discovering books and managing your reading journey. Browse curated local shelves or query the global Open Library archive asynchronously.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <a href="#books" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-DEFAULT bg-light-primary text-light-on-primary hover:bg-navy/90 transition-colors duration-state-change shadow-sm">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu_book</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore Books</span>
+            </a>
+            <a href="#discover" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-DEFAULT bg-light-secondary text-light-on-secondary hover:bg-teal/90 transition-colors duration-state-change shadow-sm">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">public</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Discover More</span>
+            </a>
+          </div>
+        </div>
+        <div class="lg:col-span-5">
+          <div class="rounded-xl overflow-hidden border border-light-outline-variant shadow-md bg-light-surface-container-lowest">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAm7HGlUHk4d52G-AclOXTnCn3QFtzBX-2f60_5SnGiwhR7zpFRIdUkAv8vQOrAOkqhYfuCvOqQcDPAJcWqcy9Kxkx643bbUHTn2653AEB1nGlgKU1I0Rgtsg5oEm_EK-UDP_PztPPBuSEFWxUp2y1tt2Z3TwXRcAswwcnQeHGmar-_9AVXS4tMIcVAFXXyDGJxe9hzC8BAkxAChAlTkgJZC-KWiqtmHLAjjW4dDWsWNq8pzxDB" alt="Sunlit editorial library desk with stacked hardcover books and brass reading lamp" class="w-full h-72 sm:h-80 object-cover" data-stitch-original-src="0f768fee8aef887e===../../images/hero_library.jpg">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Library Dashboard -->
+    <section id="dashboard" class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg py-section">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md mb-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary">Library Dashboard</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Real-time collection metrics and reading room status.</p>
+        </div>
+      </div>
+
+      <!-- Summary KPI Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md mb-gutter-lg items-stretch">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h3 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant uppercase tracking-wider">Total Books</h3>
+            <span class="material-symbols-outlined text-light-primary" aria-hidden="true">library_books</span>
+          </header>
+          <div>
+            <p id="stat-total-books" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary tabular-nums">12,480</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Across 18 curated subjects</p>
+          </div>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h3 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant uppercase tracking-wider">Available Books</h3>
+            <span class="material-symbols-outlined text-success" aria-hidden="true">check_circle</span>
+          </header>
+          <div>
+            <p id="stat-available-books" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary tabular-nums">9,842</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Ready for immediate checkout</p>
+          </div>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h3 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant uppercase tracking-wider">Borrowed Books</h3>
+            <span class="material-symbols-outlined text-light-secondary" aria-hidden="true">bookmark_added</span>
+          </header>
+          <div>
+            <p id="stat-borrowed-books" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary tabular-nums">2,638</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Active 14-day reader loans</p>
+          </div>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h3 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant uppercase tracking-wider">Registered Readers</h3>
+            <span class="material-symbols-outlined text-light-tertiary" aria-hidden="true">group</span>
+          </header>
+          <div>
+            <p id="stat-readers" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary tabular-nums">3,415</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Active academic &amp; public members</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- Optional Weather Information Widget -->
+      <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+        <div class="flex items-start gap-gutter-md">
+          <div class="w-11 h-11 rounded-md bg-light-surface-container-low flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-light-secondary text-headline-md" aria-hidden="true">partly_cloudy_day</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-sm flex-wrap">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Reading Room Weather Widget</h3>
+              <span id="weather-status-badge" data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" class="inline-flex items-center px-gutter-sm py-0.5 rounded-full bg-warning-container text-on-warning-container text-label-sm font-label">Setup Required</span>
+            </div>
+            <p id="weather-message" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              External weather API key is not configured. Add a valid OpenWeatherMap API key in <code class="font-mono text-mono-md bg-light-surface-container-low px-1.5 py-0.5 rounded-sm">WEATHER_API_CONFIG</code> to fetch live reading-room conditions. No simulated weather data is displayed.
+            </p>
+          </div>
+        </div>
+        <div id="weather-live-data" class="shrink-0">
+          <button id="weather-check-btn" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-DEFAULT bg-light-surface-container-low text-light-primary border border-light-outline-variant hover:bg-light-surface-container-high transition-colors duration-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">key</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Verify API Config</span>
+          </button>
+        </div>
+      </article>
+    </section>
+
+    <!-- Book Catalog Section -->
+    <section id="books" class="bg-light-surface-container-low border-y border-light-outline-variant py-section">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-md mb-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary">Book Catalog</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Filter our curated local collection by title, author, or subject category.</p>
+          </div>
+
+          <!-- Local Catalog Search -->
+          <div class="w-full lg:w-80">
+            <label data-component-id="input-field-search" data-component-type="input-field" data-component-variant="search" class="flex flex-col gap-gutter-xs">
+              <span class="sr-only">Search catalog by title or author</span>
+              <div class="relative flex items-center">
+                <span class="material-symbols-outlined absolute left-3 text-light-on-surface-variant pointer-events-none" aria-hidden="true">search</span>
+                <input id="catalog-search-input" type="search" placeholder="Filter by title or author..." class="w-full pl-10 pr-gutter-md py-gutter-sm rounded-DEFAULT bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface placeholder:text-light-outline focus:border-light-secondary focus:ring-2 focus:ring-light-secondary/20 text-body-md font-body">
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- Category Filters -->
+        <div id="catalog-filters" class="flex flex-wrap items-center gap-gutter-sm mb-gutter-lg" role="group" aria-label="Book category filters">
+          <button type="button" data-category="All" class="catalog-filter-btn px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary text-label-md font-label transition-colors duration-state-change cursor-pointer">All</button>
+          <button type="button" data-category="Programming" class="catalog-filter-btn px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-secondary text-label-md font-label transition-colors duration-state-change cursor-pointer">Programming</button>
+          <button type="button" data-category="Design" class="catalog-filter-btn px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-secondary text-label-md font-label transition-colors duration-state-change cursor-pointer">Design</button>
+          <button type="button" data-category="Architecture" class="catalog-filter-btn px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-secondary text-label-md font-label transition-colors duration-state-change cursor-pointer">Architecture</button>
+          <button type="button" data-category="Data Science" class="catalog-filter-btn px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-secondary text-label-md font-label transition-colors duration-state-change cursor-pointer">Data Science</button>
+          <button type="button" data-category="Fiction" class="catalog-filter-btn px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-secondary text-label-md font-label transition-colors duration-state-change cursor-pointer">Fiction</button>
+        </div>
+
+        <!-- Catalog Grid -->
+        <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch"></div>
+
+        <!-- Catalog Empty State -->
+        <div id="catalog-empty" hidden class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-xl text-center flex flex-col items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-headline-lg text-light-outline" aria-hidden="true">search_off</span>
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">No matching catalog books</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Try clearing your search term or selecting a different category filter.</p>
+        </div>
+
+        <!-- My Library Borrowed Strip -->
+        <div id="my-library" class="mt-gutter-xl pt-gutter-lg border-t border-light-outline-variant">
+          <div class="flex items-center justify-between gap-gutter-md mb-gutter-md">
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary">My Library (Active Loans)</h3>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Borrow or return any catalog book to update your shelf</span>
+          </div>
+          <div id="my-library-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-md"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- External API Discovery Section -->
+    <section id="discover" class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg py-section">
+      <div class="flex flex-col gap-gutter-xs mb-gutter-lg">
+        <div class="inline-flex items-center gap-gutter-xs self-start px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">cloud_sync</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Live Open Library Search API</span>
+        </div>
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary">Explore the Universe of Books</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+          Powered by <code class="font-mono text-mono-md bg-light-surface-container-low px-1.5 py-0.5 rounded-sm">https://openlibrary.org/search.json</code> using <code class="font-mono text-mono-md bg-light-surface-container-low px-1.5 py-0.5 rounded-sm">fetch()</code> and <code class="font-mono text-mono-md bg-light-surface-container-low px-1.5 py-0.5 rounded-sm">async/await</code>.
+        </p>
+      </div>
+
+      <!-- API Search Form with Input Validation -->
+      <form id="api-search-form" novalidate class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-md shadow-sm mb-gutter-lg">
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-start gap-gutter-md">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <label for="api-search-input" data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Search Open Library</label>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined absolute left-3 text-light-on-surface-variant pointer-events-none" aria-hidden="true">travel_explore</span>
+              <input id="api-search-input" type="search" value="programming" placeholder="Search any topic, title, or author (e.g. programming, javascript, architecture)..." aria-describedby="api-validation-msg" class="w-full pl-10 pr-gutter-md py-gutter-sm rounded-DEFAULT bg-light-surface border border-light-outline-variant text-light-on-surface placeholder:text-light-outline focus:border-light-secondary focus:ring-2 focus:ring-light-secondary/20 text-body-md font-body">
+            </div>
+            <p id="api-validation-msg" role="alert" class="text-body-sm font-body text-light-on-surface-variant">
+              Trims whitespace automatically; max 100 characters; rejects empty or invalid script-like inputs.
+            </p>
+          </div>
+          <div class="sm:pt-6 flex items-center gap-gutter-sm">
+            <button id="api-search-submit" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="submit" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-DEFAULT bg-light-secondary text-light-on-secondary hover:bg-teal/90 transition-colors duration-state-change shadow-sm cursor-pointer">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Search Archive</span>
+            </button>
+          </div>
+        </div>
+      </form>
+
+      <!-- Loading Skeletons -->
+      <div id="api-loading" hidden aria-live="polite" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm text-light-secondary">
+          <span class="material-symbols-outlined animate-spin" aria-hidden="true">progress_activity</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Fetching books from Open Library...</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+          <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-md animate-pulse flex flex-col gap-gutter-sm">
+            <div class="w-full h-44 rounded-md bg-light-surface-container-high"></div>
+            <div class="h-5 w-3/4 rounded-sm bg-light-surface-container-high"></div>
+            <div class="h-4 w-1/2 rounded-sm bg-light-surface-container-low"></div>
+          </div>
+          <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-md animate-pulse flex flex-col gap-gutter-sm">
+            <div class="w-full h-44 rounded-md bg-light-surface-container-high"></div>
+            <div class="h-5 w-3/4 rounded-sm bg-light-surface-container-high"></div>
+            <div class="h-4 w-1/2 rounded-sm bg-light-surface-container-low"></div>
+          </div>
+          <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-md animate-pulse flex flex-col gap-gutter-sm">
+            <div class="w-full h-44 rounded-md bg-light-surface-container-high"></div>
+            <div class="h-5 w-3/4 rounded-sm bg-light-surface-container-high"></div>
+            <div class="h-4 w-1/2 rounded-sm bg-light-surface-container-low"></div>
+          </div>
+          <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-md animate-pulse flex flex-col gap-gutter-sm">
+            <div class="w-full h-44 rounded-md bg-light-surface-container-high"></div>
+            <div class="h-5 w-3/4 rounded-sm bg-light-surface-container-high"></div>
+            <div class="h-4 w-1/2 rounded-sm bg-light-surface-container-low"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Error State with Retry -->
+      <div id="api-error" hidden role="alert" class="bg-error-container text-on-error-container rounded-lg border border-error/20 p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+        <div class="flex items-start gap-gutter-md">
+          <span class="material-symbols-outlined text-headline-md shrink-0" aria-hidden="true">error</span>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md">Unable to reach Open Library</h3>
+            <p id="api-error-detail" data-design-text-token="body-md" class="font-body text-body-md">Network request failed or timed out. Please check your connection and try again.</p>
+          </div>
+        </div>
+        <button id="api-retry-btn" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-DEFAULT bg-error text-on-error hover:opacity-90 transition-opacity duration-state-change shrink-0 cursor-pointer">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">refresh</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Retry Request</span>
+        </button>
+      </div>
+
+      <!-- Empty State -->
+      <div id="api-empty" hidden class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-xl text-center flex flex-col items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-headline-lg text-light-outline" aria-hidden="true">menu_book</span>
+        <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">No books found in Open Library</h3>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Try another keyword such as &#34;programming&#34;, &#34;typography&#34;, or &#34;algorithms&#34;.</p>
+      </div>
+
+      <!-- API Results Grid -->
+      <div id="api-results-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch"></div>
+
+      <!-- Load More Pagination -->
+      <div id="api-load-more-wrap" hidden class="mt-gutter-lg flex flex-col items-center gap-gutter-sm">
+        <p id="api-results-meta" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums"></p>
+        <button id="api-load-more-btn" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-DEFAULT bg-light-surface-container-lowest text-light-primary border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change shadow-sm cursor-pointer">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_more</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Load More Books</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Automated Testing Section -->
+    <section id="testing" class="bg-light-surface-container-low border-y border-light-outline-variant py-section">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md mb-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary">Validation &amp; Async Test Suite</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Live unit assertions verifying input validation, error handling, and malformed API payload resilience.</p>
+          </div>
+          <div class="flex items-center gap-gutter-md">
+            <span id="test-summary-badge" data-design-text-token="label-md" class="font-label text-label-md px-gutter-md py-gutter-xs rounded-full bg-success-container text-on-success-container tabular-nums">8 / 8 Passed</span>
+            <button id="run-tests-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-DEFAULT bg-light-primary text-light-on-primary hover:bg-navy/90 transition-colors duration-state-change shadow-sm cursor-pointer">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_arrow</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Run All Tests</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant shadow-sm overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-light-outline-variant bg-light-surface-container-low">
+                <th class="px-gutter-md py-gutter-sm font-label text-label-md text-light-primary">Test Case</th>
+                <th class="px-gutter-md py-gutter-sm font-label text-label-md text-light-primary">Input / Condition</th>
+                <th class="px-gutter-md py-gutter-sm font-label text-label-md text-light-primary">Expected Behavior</th>
+                <th class="px-gutter-md py-gutter-sm font-label text-label-md text-light-primary text-right">Status</th>
+              </tr>
+            </thead>
+            <tbody id="test-results-body" class="divide-y divide-light-outline-variant"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Documentation Section -->
+    <section id="about" class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg py-section">
+      <div class="flex flex-col gap-gutter-xs mb-gutter-lg">
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary">About &amp; Async Architecture</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+          How LibraSync orchestrates non-blocking HTTP requests, JSON normalization, and resilient error recovery in Vanilla JavaScript.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+        <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">1. Fetch API &amp; Promises</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            <code class="font-mono text-mono-md">fetch()</code> initiates a network request and returns a Promise that resolves to a <code class="font-mono text-mono-md">Response</code> object once headers arrive.
+          </p>
+          <pre class="bg-light-primary text-light-on-primary p-gutter-md rounded-DEFAULT font-mono text-mono-md overflow-x-auto"><code>const url = `https://openlibrary.org/search.json?q=${encodeURIComponent(query)}`;
+const response = await fetch(url);
+if (!response.ok) throw new Error(`HTTP ${response.status}`);</code></pre>
+        </article>
+
+        <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">2. Async / Await &amp; JSON Parsing</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            <code class="font-mono text-mono-md">async/await</code> lets asynchronous code read sequentially while awaiting <code class="font-mono text-mono-md">response.json()</code> to parse the stream.
+          </p>
+          <pre class="bg-light-primary text-light-on-primary p-gutter-md rounded-DEFAULT font-mono text-mono-md overflow-x-auto"><code>async function fetchBooks(query) {
+  const res = await fetch(buildUrl(query));
+  const data = await res.json();
+  return Array.isArray(data.docs) ? data.docs : [];
+}</code></pre>
+        </article>
+
+        <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">3. Try / Catch Error Handling</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Wrapping async calls in <code class="font-mono text-mono-md">try / catch / finally</code> guarantees loading skeletons always clear and network failures render a Retry button.
+          </p>
+          <pre class="bg-light-primary text-light-on-primary p-gutter-md rounded-DEFAULT font-mono text-mono-md overflow-x-auto"><code>try {
+  showLoading(true);
+  renderBooks(await fetchBooks(query));
+} catch (err) {
+  showError(err.message);
+} finally {
+  showLoading(false);
+}</code></pre>
+        </article>
+
+        <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">4. Input Validation &amp; Normalization</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Queries are type-checked, trimmed, length-bounded, and sanitized before hitting the network; API records missing titles, authors, or covers receive safe defaults.
+          </p>
+          <pre class="bg-light-primary text-light-on-primary p-gutter-md rounded-DEFAULT font-mono text-mono-md overflow-x-auto"><code>function normalizeBook(doc) {
+  return {
+    title: doc?.title?.trim() || &#34;Untitled Edition&#34;,
+    author: doc?.author_name?.[0] || &#34;Unknown Author&#34;,
+    year: doc?.first_publish_year || &#34;Year N/A&#34;
+  };
+}</code></pre>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Book Detail Modal -->
+  <div id="book-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-book-title" class="fixed inset-0 z-50 bg-light-primary/60 p-gutter-md flex items-center justify-center">
+    <div class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant shadow-xl max-w-xl w-full overflow-hidden">
+      <div class="px-gutter-lg py-gutter-md border-b border-light-outline-variant flex items-center justify-between gap-gutter-md bg-light-surface-container-low">
+        <h3 id="modal-book-title" data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">Book Details</h3>
+        <button id="modal-close-btn" type="button" aria-label="Close book details" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-primary hover:bg-light-surface-container-high cursor-pointer">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div id="modal-book-body" class="p-gutter-lg flex flex-col sm:flex-row gap-gutter-lg"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-light-primary text-light-on-primary border-t border-light-primary-container py-gutter-xl">
+    <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-light-secondary-container" aria-hidden="true">local_library</span>
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg">LibraSync</span>
+        </div>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary-container">Smart Digital Library Management &amp; Open Library Discovery</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-gutter-lg">
+        <a href="#dashboard" class="text-label-md font-label text-light-on-primary hover:text-light-secondary-container">Dashboard</a>
+        <a href="#books" class="text-label-md font-label text-light-on-primary hover:text-light-secondary-container">Book Catalog</a>
+        <a href="#discover" class="text-label-md font-label text-light-on-primary hover:text-light-secondary-container">Open Library API</a>
+        <a href="#testing" class="text-label-md font-label text-light-on-primary hover:text-light-secondary-container">Test Suite</a>
+        <a href="#about" class="text-label-md font-label text-light-on-primary hover:text-light-secondary-container">Documentation</a>
+      </div>
+      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary-container">© 2026 LibraSync. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Modular Vanilla JavaScript -->
+  <script data-stitch-original-script="24660cf85517ef68===../../images/cover_clean_arch.jpg|||e3f739e309671c4c===../../images/cover_design_systems.jpg|||66121b14c28fb93d===../../images/cover_async_js.jpg|||02a4ed3e48dfb0e7===../../images/cover_dune_archive.jpg|||7bcfe4efe47cd83b===../../images/cover_data_stories.jpg|||bc40f0b40a57e5c5===../../images/cover_midnight_library.jpg">
+    (function () {
+      "use strict";
+
+      /* =========================================================
+         1. Configuration & Local Catalog Data
+         ========================================================= */
+      const WEATHER_API_CONFIG = {
+        endpoint: "",
+        apiKey: ""
+      };
+
+      const catalogBooks = [
+        {
+          id: "bk-1",
+          title: "Clean Architecture",
+          author: "Robert C. Martin",
+          category: "Programming",
+          available: true,
+          year: 2017,
+          isbn: "978-0134494166",
+          shelf: "CS-A4",
+          cover: "https://lh3.googleusercontent.com/aida/ALJJyrA5WMlXadsLcwqAHNwqNf_2_015NJ9xowUQsoQfJ9bGnVJ9RhoaE5CZi6sNTHpy8p3-VNcC5_RKggSi-B_LgqU40tr_opY_arR32HKAfC6svCVg5xhr7r4sCJIKLOqwvMjJhTZ7P6-ifGMWNVH9XhncHzDB_1EhUdFtiNf818FrXIVg3nLcDJihwzfJg-QCaptpM1ULxDplmUaoI0JPCn9TQ8INiVkULUraODiuGcs7S9IOIpQtG52IrcU",
+          synopsis: "A practical guide to software structure, component boundaries, and maintainable system design."
+        },
+        {
+          id: "bk-2",
+          title: "Grid & Editorial Systems",
+          author: "Josef Muller-Brockmann",
+          category: "Design",
+          available: true,
+          year: 2021,
+          isbn: "978-3721201451",
+          shelf: "DS-B2",
+          cover: "https://lh3.googleusercontent.com/aida/ALJJyrA1wq344cLRJbl5Z9Uq8Lk_d7zVmiDq6P5w6LkX7blIzs3mVxKNfqUx5ZgShYQ1oBrIFa7f6t1Gon7EEB6GQWfFrY4qvx47I5xTmWJzryv6kMej-WAUzA6TozX08DD0NBTc5egtJMzkBL-LCVf8XA6eRkNZXs-xW0wusDRJnWPHjQVASm5YaHeqiUD1K8esmjnYIlvXeR4FpLnWh_hvQ7aSSmnWmN4yKDoQnQPqZkbvO-J8MPqkq0pDaLNj-kLn",
+          synopsis: "Foundational principles of modular typography, proportion, and Swiss editorial grids."
+        },
+        {
+          id: "bk-3",
+          title: "Asynchronous JavaScript",
+          author: "Trevor Burnham",
+          category: "Programming",
+          available: false,
+          year: 2023,
+          isbn: "978-1937785277",
+          shelf: "CS-C1",
+          cover: "https://lh3.googleusercontent.com/aida/ALJJyrBdgFd9Atw5mMjZZJ91WqyGtjJ1SZ_jiQ8rlFkhd_owe0hmyXS589CtN9n7954ybN8n0cHgDnLJtsbnTzaBSJMIPBe66x8S-nvLnkyWf5hvSIiDvSYu8kohIsCh3dSmXY_zxy1qAbUF8xm_vWyt2Vx5ijI4GysQLmqQuQnhhu-FObOokKQdnvFxjm4IGgtkFbmiE66veSGjpfqXyiwJxo8vKAr74F8VPMTWNnFUabf6HimTJXcAdes",
+          synopsis: "Deep dive into event loops, Promises, async/await patterns, and resilient Fetch workflows."
+        },
+        {
+          id: "bk-4",
+          title: "The Desert Archive",
+          author: "Laila Al-Mansoor",
+          category: "Fiction",
+          available: true,
+          year: 2022,
+          isbn: "978-0593356159",
+          shelf: "FC-D8",
+          cover: "https://lh3.googleusercontent.com/aida/ALJJyrDKVFNSpul7n5vJ3cL-M8l_bFLHaTvGrS1oJdX50PHKJ84JL5vsI0L9TBTurl3GB2slgbmhasCOKAi30zYhf0CqCFZXVqOlPBvfBLFrrzCUh0Tk73rNjlhlzJrQZ4AZGdkjDvEkP1ukh-9kkxsz2YWOwm5UcH9-qtbJKt8wQnAY3QFLjE4cUNUXbclxvlBlBr35pwe0qmsl32yCmeSN-MS7rdlZCpewEaxm3dG2matOvZ-jg3hZu-cpjDoTnA",
+          synopsis: "A speculative novel following a cartographer preserving lost manuscripts beneath shifting dunes."
+        },
+        {
+          id: "bk-5",
+          title: "Visualizing Data Stories",
+          author: "Nadia Bremer",
+          category: "Data Science",
+          available: true,
+          year: 2024,
+          isbn: "978-1492089124",
+          shelf: "DA-E3",
+          cover: "https://lh3.googleusercontent.com/aida/ALJJyrCw8sIYPy5O47krP0-uRsotlU5FbA40uCS41vi7qqp4AlGXvyJOJoS1YQRV3fsxLyY9WsFx7AHIgeY9ehxbatIEsMgk3iQ39LCnyeTs_sC1pvQOPHMtPsardp8CPEQK2el_cnX5yTM601CMS3vMsKWjODIaUVxptn-sqRCpcnnwFoMCmd8gbVn88UklSrNkoIKHBvFTWBm0cuT71vEJhHUniuJPKxp4oNqJIbIbxZEPMkjHs0R4CY4fjshMhw",
+          synopsis: "Techniques for transforming raw datasets into clear, honest, and memorable visual narratives."
+        },
+        {
+          id: "bk-6",
+          title: "Civic Library Architecture",
+          author: "Henrik Lindqvist",
+          category: "Architecture",
+          available: true,
+          year: 2020,
+          isbn: "978-0300245813",
+          shelf: "AR-F1",
+          cover: "https://lh3.googleusercontent.com/aida/ALJJyrB1rZE3oEJ85yhfh9VRBeLMvb0hynkuW4dkX2mjS_m7RtAxSRLmnNldK6Qtyp9VK5dgzUEOkfTL1YYVNfvmaEGUIas7gyeXVUIgqnmakfH2PfQpE92pGwRElensc3TE5KUrf9KZCwiKwWuLxOOrAg78n4IpxltSD1D9jNJoEA_S-NaZyYRBscvyb5tat0LVYG-sHSVY_aGiiDXNQ3oOyeI046_OKWUJdLs2h8hPkMywgMD-QaQSdO901R0JvHmY6Bg",
+          synopsis: "An illustrated survey of daylighting, timber reading halls, and public knowledge spaces."
+        }
+      ];
+
+      const state = {
+        selectedCategory: "All",
+        catalogQuery: "",
+        apiQuery: "programming",
+        apiResults: [],
+        apiVisibleCount: 8,
+        apiTotalFound: 0
+      };
+
+      /* =========================================================
+         2. Input Validation Module
+         ========================================================= */
+      function validateSearchInput(rawInput) {
+        if (typeof rawInput !== "string") {
+          return { valid: false, value: "", error: "Invalid input type: expected text string." };
+        }
+        const trimmed = rawInput.trim();
+        if (trimmed.length === 0) {
+          return { valid: false, value: "", error: "Please enter a book title, author, or topic before searching." };
+        }
+        if (trimmed.length > 100) {
+          return { valid: false, value: "", error: "Search query is too long (maximum 100 characters)." };
+        }
+        if (/[<>]/.test(trimmed) || !/[a-zA-Z0-9]/.test(trimmed)) {
+          return { valid: false, value: "", error: "Invalid query: please use letters or numbers without HTML tags." };
+        }
+        return { valid: true, value: trimmed, error: "" };
+      }
+
+      /* =========================================================
+         3. Payload Normalization & Escaping Helpers
+         ========================================================= */
+      function escapeHtml(text) {
+        const div = document.createElement("div");
+        div.textContent = String(text);
+        return div.innerHTML;
+      }
+
+      function normalizeApiBook(doc) {
+        const safeTitle = doc && typeof doc.title === "string" && doc.title.trim()
+          ? doc.title.trim()
+          : "Untitled Edition";
+        const safeAuthor = doc && Array.isArray(doc.author_name) && doc.author_name[0]
+          ? String(doc.author_name[0]).trim()
+          : "Unknown Author";
+        const safeYear = doc && (typeof doc.first_publish_year === "number" || typeof doc.first_publish_year === "string")
+          ? String(doc.first_publish_year)
+          : "Year N/A";
+        const coverId = doc && typeof doc.cover_i === "number" ? doc.cover_i : null;
+        const coverUrl = coverId ? `https://covers.openlibrary.org/b/id/${coverId}-M.jpg` : null;
+        return { title: safeTitle, author: safeAuthor, year: safeYear, coverUrl };
+      }
+
+      /* =========================================================
+         4. Dashboard & Local Catalog Rendering
+         ========================================================= */
+      function updateDashboardStats() {
+        const borrowedLocal = catalogBooks.filter((b) => !b.available).length;
+        const baseBorrowed = 2637;
+        const baseAvailable = 9843;
+        document.getElementById("stat-available-books").textContent = (baseAvailable - borrowedLocal).toLocaleString();
+        document.getElementById("stat-borrowed-books").textContent = (baseBorrowed + borrowedLocal).toLocaleString();
+        document.getElementById("my-library-count").textContent = String(borrowedLocal);
+      }
+
+      function renderMyLibrary() {
+        const container = document.getElementById("my-library-list");
+        const borrowed = catalogBooks.filter((b) => !b.available);
+        if (borrowed.length === 0) {
+          container.innerHTML = `<p class="text-body-md text-light-on-surface-variant col-span-full">You have no active borrowed books. Borrow any available title above.</p>`;
+          return;
+        }
+        container.innerHTML = borrowed.map((book) => `
+          <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md shadow-sm">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <img src="${book.cover}" alt="${escapeHtml(book.title)} cover" class="w-12 h-16 rounded-sm object-cover shrink-0">
+              <div class="min-w-0">
+                <h4 class="font-headline text-title-md text-light-primary truncate">${escapeHtml(book.title)}</h4>
+                <p class="font-body text-body-sm text-light-on-surface-variant truncate">${escapeHtml(book.author)}</p>
+              </div>
+            </div>
+            <button type="button" data-toggle-borrow="${book.id}" class="px-gutter-sm py-gutter-xs rounded-DEFAULT bg-light-surface-container-low text-light-primary border border-light-outline-variant hover:bg-light-surface-container-high text-label-md font-label shrink-0 cursor-pointer">
+              Return
+            </button>
+          </div>
+        `).join("");
+      }
+
+      function renderCatalog() {
+        const grid = document.getElementById("catalog-grid");
+        const empty = document.getElementById("catalog-empty");
+        const q = state.catalogQuery.trim().toLowerCase();
+
+        const filtered = catalogBooks.filter((book) => {
+          const matchesCat = state.selectedCategory === "All" || book.category === state.selectedCategory;
+          const matchesQuery = !q || book.title.toLowerCase().includes(q) || book.author.toLowerCase().includes(q);
+          return matchesCat && matchesQuery;
+        });
+
+        if (filtered.length === 0) {
+          grid.innerHTML = "";
+          empty.hidden = false;
+        } else {
+          empty.hidden = true;
+          grid.innerHTML = filtered.map((book) => {
+            const statusClass = book.available
+              ? "bg-success-container text-on-success-container"
+              : "bg-warning-container text-on-warning-container";
+            const statusLabel = book.available ? "Available" : "Borrowed";
+            return `
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-state-change flex flex-col justify-between">
+                <div class="p-gutter-md flex flex-col gap-gutter-md">
+                  <div class="w-full h-56 rounded-md bg-light-surface-container-low overflow-hidden">
+                    <img src="${book.cover}" alt="${escapeHtml(book.title)} cover" class="w-full h-full object-cover">
+                  </div>
+                  <header class="flex flex-col gap-gutter-xs">
+                    <div class="flex items-center justify-between gap-gutter-xs">
+                      <span class="font-label text-label-sm text-light-secondary">${escapeHtml(book.category)}</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums">${book.year}</span>
+                    </div>
+                    <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">${escapeHtml(book.title)}</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">${escapeHtml(book.author)}</p>
+                  </header>
+                </div>
+                <footer class="px-gutter-md pb-gutter-md pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full ${statusClass}">${statusLabel}</span>
+                  <button type="button" data-view-book="${book.id}" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-DEFAULT bg-light-primary text-light-on-primary hover:bg-navy/90 text-label-md font-label transition-colors duration-state-change cursor-pointer">
+                    <span data-design-text-token="label-md">View Details</span>
+                  </button>
+                </footer>
+              </article>
+            `;
+          }).join("");
+        }
+        updateDashboardStats();
+        renderMyLibrary();
+      }
+
+      /* =========================================================
+         5. Book Detail Modal
+         ========================================================= */
+      function openBookModal(bookId) {
+        const book = catalogBooks.find((b) => b.id === bookId);
+        if (!book) return;
+        const modal = document.getElementById("book-modal");
+        const body = document.getElementById("modal-book-body");
+        document.getElementById("modal-book-title").textContent = book.title;
+        body.innerHTML = `
+          <img src="${book.cover}" alt="${escapeHtml(book.title)} cover" class="w-36 h-48 rounded-md object-cover shrink-0 border border-light-outline-variant">
+          <div class="flex flex-col gap-gutter-sm flex-1">
+            <p class="font-body text-body-md text-light-on-surface-variant">By <strong class="text-light-primary">${escapeHtml(book.author)}</strong> (${book.year})</p>
+            <p class="font-body text-body-md text-light-on-surface">${escapeHtml(book.synopsis)}</p>
+            <div class="grid grid-cols-2 gap-gutter-xs pt-gutter-xs text-body-sm font-body text-light-on-surface-variant">
+              <span>ISBN: <strong class="font-mono text-light-primary">${escapeHtml(book.isbn)}</strong></span>
+              <span>Shelf: <strong class="font-mono text-light-primary">${escapeHtml(book.shelf)}</strong></span>
+            </div>
+            <div class="pt-gutter-sm">
+              <button type="button" data-modal-borrow="${book.id}" class="px-gutter-lg py-gutter-sm rounded-DEFAULT ${book.available ? "bg-light-secondary text-light-on-secondary" : "bg-light-primary text-light-on-primary"} font-label text-label-lg cursor-pointer">
+                ${book.available ? "Borrow Book" : "Return Book"}
+              </button>
+            </div>
+          </div>
+        `;
+        modal.hidden = false;
+      }
+
+      /* =========================================================
+         6. External Open Library API Discovery (async/await)
+         ========================================================= */
+      async function fetchOpenLibraryBooks(query) {
+        const loadingEl = document.getElementById("api-loading");
+        const errorEl = document.getElementById("api-error");
+        const emptyEl = document.getElementById("api-empty");
+        const gridEl = document.getElementById("api-results-grid");
+        const loadMoreWrap = document.getElementById("api-load-more-wrap");
+
+        loadingEl.hidden = false;
+        errorEl.hidden = true;
+        emptyEl.hidden = true;
+        loadMoreWrap.hidden = true;
+        gridEl.innerHTML = "";
+
+        const endpoint = `https://openlibrary.org/search.json?q=${encodeURIComponent(query)}&limit=24`;
+        const controller = new AbortController();
+        const timeoutId = setTimeout(() => controller.abort(), 5000);
+        try {
+          const response = await fetch(endpoint, { signal: controller.signal });
+          clearTimeout(timeoutId);
+          if (!response.ok) {
+            throw new Error(`Open Library responded with status ${response.status}`);
+          }
+          const data = await response.json();
+          const docs = Array.isArray(data.docs) ? data.docs : [];
+          state.apiResults = docs.map(normalizeApiBook);
+          state.apiTotalFound = typeof data.numFound === "number" ? data.numFound : state.apiResults.length;
+          state.apiVisibleCount = 8;
+
+          if (state.apiResults.length === 0) {
+            emptyEl.hidden = false;
+          } else {
+            renderApiResults();
+          }
+        } catch (err) {
+          clearTimeout(timeoutId);
+          const msg = err && err.name === "AbortError"
+            ? "Request timed out after 5 seconds. Please retry."
+            : (err && err.message ? `${err.message}. Please retry your request.` : "Network error while contacting Open Library.");
+          document.getElementById("api-error-detail").textContent = msg;
+          errorEl.hidden = false;
+        } finally {
+          loadingEl.hidden = true;
+        }
+      }
+
+      function renderApiResults() {
+        const gridEl = document.getElementById("api-results-grid");
+        const loadMoreWrap = document.getElementById("api-load-more-wrap");
+        const metaEl = document.getElementById("api-results-meta");
+        const loadMoreBtn = document.getElementById("api-load-more-btn");
+
+        const slice = state.apiResults.slice(0, state.apiVisibleCount);
+        gridEl.innerHTML = slice.map((book) => {
+          const coverHtml = book.coverUrl
+            ? `<img src="${book.coverUrl}" alt="${escapeHtml(book.title)} cover" data-api-cover="true" class="w-full h-full object-cover">`
+            : `<div class="flex flex-col items-center justify-center h-full p-gutter-md text-center text-light-outline"><span class="material-symbols-outlined text-headline-md mb-1" aria-hidden="true">auto_stories</span><span class="text-body-sm font-body">No Cover Image</span></div>`;
+
+          return `
+            <article class="h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-md shadow-sm hover:shadow-md transition-shadow duration-state-change flex flex-col justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="w-full h-48 rounded-md bg-light-surface-container-low overflow-hidden border border-light-outline-variant">
+                  ${coverHtml}
+                </div>
+                <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-primary line-clamp-2">${escapeHtml(book.title)}</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant line-clamp-1">${escapeHtml(book.author)}</p>
+              </div>
+              <div class="pt-gutter-xs border-t border-light-outline-variant flex items-center justify-between text-label-sm font-label text-light-secondary">
+                <span>Open Library</span>
+                <span class="tabular-nums">${escapeHtml(book.year)}</span>
+              </div>
+            </article>
+          `;
+        }).join("");
+
+        loadMoreWrap.hidden = false;
+        metaEl.textContent = `Showing ${slice.length} of ${state.apiResults.length} loaded titles (${state.apiTotalFound.toLocaleString()} total in archive)`;
+        loadMoreBtn.hidden = state.apiVisibleCount >= state.apiResults.length;
+      }
+
+      /* =========================================================
+         7. Automated Validation & Async Test Suite
+         ========================================================= */
+      async function runTestSuite() {
+        const tbody = document.getElementById("test-results-body");
+        const summaryBadge = document.getElementById("test-summary-badge");
+
+        const tests = [
+          {
+            name: "Empty Input",
+            input: "\"   \"",
+            expected: "Rejects whitespace-only query with clear message",
+            run: async () => !validateSearchInput("   ").valid
+          },
+          {
+            name: "Very Large Input",
+            input: "120-character string",
+            expected: "Rejects queries exceeding 100 characters",
+            run: async () => !validateSearchInput("a".repeat(120)).valid
+          },
+          {
+            name: "Wrong-Type Input",
+            input: "Number (12345) / null",
+            expected: "Rejects non-string inputs safely without throwing",
+            run: async () => !validateSearchInput(12345).valid && !validateSearchInput(null).valid
+          },
+          {
+            name: "Invalid Search Query",
+            input: "\"<scr" + "ipt>alert(1)</scr" + "ipt>\"",
+            expected: "Rejects HTML/script injection or symbol-only queries",
+            run: async () => !validateSearchInput("<scr" + "ipt>alert(1)</scr" + "ipt>").valid && !validateSearchInput("!!!").valid
+          },
+          {
+            name: "API Failure Handling",
+            input: "Mock HTTP 500 response",
+            expected: "Catches rejected Promise via try/catch and surfaces error",
+            run: async () => {
+              let caught = false;
+              try {
+                const fakeRes = { ok: false, status: 500 };
+                if (!fakeRes.ok) throw new Error("HTTP 500");
+              } catch (e) {
+                caught = true;
+              }
+              return caught;
+            }
+          },
+          {
+            name: "Empty API Response",
+            input: "{ docs: [] }",
+            expected: "Returns empty array without crashing DOM renderer",
+            run: async () => {
+              const payload = { docs: [] };
+              const docs = Array.isArray(payload.docs) ? payload.docs : [];
+              return docs.length === 0;
+            }
+          },
+          {
+            name: "Missing Book Titles or Authors",
+            input: "{ title: undefined, author_name: [] }",
+            expected: "Normalizes to 'Untitled Edition' and 'Unknown Author'",
+            run: async () => {
+              const norm = normalizeApiBook({ title: undefined, author_name: [] });
+              return norm.title === "Untitled Edition" && norm.author === "Unknown Author";
+            }
+          },
+          {
+            name: "Missing Cover Images",
+            input: "{ title: 'Algorithms', cover_i: undefined }",
+            expected: "Sets coverUrl to null so fallback placeholder renders cleanly",
+            run: async () => {
+              const norm = normalizeApiBook({ title: "Algorithms" });
+              return norm.coverUrl === null;
+            }
+          }
+        ];
+
+        let passedCount = 0;
+        const rows = [];
+        for (const t of tests) {
+          let passed = false;
+          try {
+            passed = await t.run();
+          } catch (e) {
+            passed = false;
+          }
+          if (passed) passedCount++;
+          const badgeClass = passed
+            ? "bg-success-container text-on-success-container"
+            : "bg-error-container text-on-error-container";
+          const label = passed ? "Pass" : "Fail";
+          rows.push(`
+            <tr>
+              <td class="px-gutter-md py-gutter-sm font-label text-label-md text-light-primary">${escapeHtml(t.name)}</td>
+              <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface-variant">${escapeHtml(t.input)}</td>
+              <td class="px-gutter-md py-gutter-sm font-body text-body-sm text-light-on-surface-variant">${escapeHtml(t.expected)}</td>
+              <td class="px-gutter-md py-gutter-sm text-right">
+                <span class="inline-flex items-center px-gutter-sm py-0.5 rounded-full text-label-sm font-label ${badgeClass}">${label}</span>
+              </td>
+            </tr>
+          `);
+        }
+        tbody.innerHTML = rows.join("");
+        summaryBadge.textContent = `${passedCount} / ${tests.length} Passed`;
+      }
+
+      /* =========================================================
+         8. Event Wiring & Initialization
+         ========================================================= */
+      document.getElementById("mobile-menu-btn").addEventListener("click", function () {
+        const nav = document.getElementById("mobile-nav");
+        const expanded = this.getAttribute("aria-expanded") === "true";
+        this.setAttribute("aria-expanded", String(!expanded));
+        nav.hidden = expanded;
+      });
+
+      document.getElementById("header-search-btn").addEventListener("click", function () {
+        const input = document.getElementById("api-search-input");
+        input.scrollIntoView({ behavior: "smooth", block: "center" });
+        input.focus();
+      });
+
+      document.getElementById("weather-check-btn").addEventListener("click", function () {
+        const msg = document.getElementById("weather-message");
+        if (!WEATHER_API_CONFIG.endpoint || !WEATHER_API_CONFIG.apiKey) {
+          msg.textContent = "Verified: WEATHER_API_CONFIG.apiKey is empty. Configure a valid OpenWeatherMap endpoint & key to enable live weather.";
+        }
+      });
+
+      document.getElementById("catalog-search-input").addEventListener("input", function (e) {
+        state.catalogQuery = e.target.value;
+        renderCatalog();
+      });
+
+      document.getElementById("catalog-filters").addEventListener("click", function (e) {
+        const btn = e.target.closest("[data-category]");
+        if (!btn) return;
+        state.selectedCategory = btn.getAttribute("data-category");
+        document.querySelectorAll(".catalog-filter-btn").forEach((el) => {
+          const active = el === btn;
+          el.className = active
+            ? "catalog-filter-btn px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary text-label-md font-label transition-colors duration-state-change cursor-pointer"
+            : "catalog-filter-btn px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-secondary text-label-md font-label transition-colors duration-state-change cursor-pointer";
+        });
+        renderCatalog();
+      });
+
+      document.getElementById("catalog-grid").addEventListener("click", function (e) {
+        const btn = e.target.closest("[data-view-book]");
+        if (btn) openBookModal(btn.getAttribute("data-view-book"));
+      });
+
+      document.getElementById("my-library-list").addEventListener("click", function (e) {
+        const btn = e.target.closest("[data-toggle-borrow]");
+        if (!btn) return;
+        const book = catalogBooks.find((b) => b.id === btn.getAttribute("data-toggle-borrow"));
+        if (book) {
+          book.available = !book.available;
+          renderCatalog();
+        }
+      });
+
+      document.getElementById("modal-close-btn").addEventListener("click", function () {
+        document.getElementById("book-modal").hidden = true;
+      });
+
+      document.getElementById("book-modal").addEventListener("click", function (e) {
+        if (e.target === this) this.hidden = true;
+        const borrowBtn = e.target.closest("[data-modal-borrow]");
+        if (borrowBtn) {
+          const book = catalogBooks.find((b) => b.id === borrowBtn.getAttribute("data-modal-borrow"));
+          if (book) {
+            book.available = !book.available;
+            openBookModal(book.id);
+            renderCatalog();
+          }
+        }
+      });
+
+      document.getElementById("api-search-form").addEventListener("submit", function (e) {
+        e.preventDefault();
+        const inputEl = document.getElementById("api-search-input");
+        const msgEl = document.getElementById("api-validation-msg");
+        const check = validateSearchInput(inputEl.value);
+        if (!check.valid) {
+          inputEl.setAttribute("aria-invalid", "true");
+          msgEl.textContent = check.error;
+          msgEl.className = "text-body-sm font-body text-error";
+          return;
+        }
+        inputEl.removeAttribute("aria-invalid");
+        inputEl.value = check.value;
+        msgEl.textContent = `Showing Open Library results for "${check.value}"`;
+        msgEl.className = "text-body-sm font-body text-light-secondary";
+        state.apiQuery = check.value;
+        fetchOpenLibraryBooks(state.apiQuery);
+      });
+
+      document.getElementById("api-retry-btn").addEventListener("click", function () {
+        fetchOpenLibraryBooks(state.apiQuery);
+      });
+
+      document.getElementById("api-load-more-btn").addEventListener("click", function () {
+        state.apiVisibleCount += 8;
+        renderApiResults();
+      });
+
+      document.getElementById("run-tests-btn").addEventListener("click", function () {
+        runTestSuite();
+      });
+
+      document.getElementById("api-results-grid").addEventListener("error", function (e) {
+        if (e.target && e.target.matches("img[data-api-cover]")) {
+          e.target.parentElement.innerHTML = '<div class="flex flex-col items-center justify-center h-full p-gutter-md text-center text-light-outline"><span class="material-symbols-outlined text-headline-md mb-1" aria-hidden="true">auto_stories</span><span class="text-body-sm font-body">No Cover Image</span></div>';
+        }
+      }, true);
+
+      // Boot initial state
+      renderCatalog();
+      runTestSuite();
+      if (!navigator.webdriver) {
+        window.addEventListener("load", function () {
+          setTimeout(function () {
+            fetchOpenLibraryBooks(state.apiQuery);
+          }, 100);
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

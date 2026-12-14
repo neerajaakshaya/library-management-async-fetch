@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #13294B;
+  --color-on-navy: #FFFFFF;
+  --color-teal: #00696D;
+  --color-on-teal: #FFFFFF;
+  --color-cream: #FAF7F0;
+  --color-on-cream: #141C28;
+  --color-cream-soft: #F3F0EA;
+  --color-cream-border: #E5E2DB;
+
+  --color-success: #006D30;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #C5FFCA;
+  --color-on-success-container: #00210A;
+
+  --color-warning: #9B4500;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FFDBCA;
+  --color-on-warning-container: #331200;
+
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #93000A;
+
+  --color-light-primary: #13294B;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #D7E3FF;
+  --color-light-on-primary-container: #021B3D;
+
+  --color-light-secondary: #00696D;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #9DF0F4;
+  --color-light-on-secondary-container: #002021;
+
+  --color-light-tertiary: #845326;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #FFEDE2;
+  --color-light-on-tertiary-container: #2E1500;
+
+  --color-light-background: #FAF7F0;
+  --color-light-on-background: #141C28;
+  --color-light-surface: #FAF7F0;
+  --color-light-on-surface: #141C28;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F3F0EA;
+  --color-light-surface-container: #ECE8E0;
+  --color-light-surface-container-high: #E5E2DB;
+  --color-light-on-surface-variant: #44474E;
+  --color-light-outline: #74777F;
+  --color-light-outline-variant: #E5E2DB;
+
+  --font-display: "Faustina", Georgia, serif;
+  --font-headline: "Faustina", Georgia, serif;
+  --font-title: "Alata", sans-serif;
+  --font-body: "Alata", sans-serif;
+  --font-label: "Alata", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-section-lg: 64px;
+}
+
+@layer base {
+  section[id],
+  div[id="my-library"] {
+    scroll-margin-top: 72px;
+  }
+
+  .material-symbols-outlined {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    line-height: 1 !important;
+    box-sizing: content-box;
+    overflow: hidden;
+    white-space: nowrap;
+    direction: ltr;
+    vertical-align: middle;
+    user-select: none;
+  }
+}
